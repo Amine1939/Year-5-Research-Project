@@ -1,0 +1,25 @@
+# created: 2026-12-02T16:43:30
+# mode: home
+# label: 
+# freq_hz: 2320000000
+# tx_level_dbm: 0.0
+# separation_m: 1.0
+# analyser: not used
+# analyser_settings: 
+# arduino: READY,polar_axis v2,HOME_OFFSET_DEG=0.00,commands: H home, G<deg> go, ? status, T switch test
+# home_offset_deg: 0.00
+# reads_per_point: 3
+# settle_s: 0.2
+# note: 
+# command: polar_logger.py home --count 10 --away 90
+timestamp,elapsed_s,iteration,away_deg,shift_pulses,shift_deg,home_s
+2026-12-02T16:43:41.230,11.19,1,90.0,0,0.0000,9.6
+2026-12-02T16:43:52.658,22.61,2,-90.0,0,0.0000,9.8
+2026-12-02T16:44:03.844,33.80,3,90.0,0,0.0000,9.6
+2026-12-02T16:44:15.272,45.23,4,-90.0,0,0.0000,9.8
+2026-12-02T16:44:26.457,56.41,5,90.0,0,0.0000,9.6
+2026-12-02T16:44:37.885,67.84,6,-90.0,0,0.0000,9.8
+2026-12-02T16:44:49.071,79.03,7,90.0,0,0.0000,9.6
+2026-12-02T16:45:00.442,90.40,8,-90.0,1,0.1125,9.7
+2026-12-02T16:45:11.627,101.58,9,90.0,0,0.0000,9.6
+2026-12-02T16:45:23.057,113.01,10,-90.0,0,0.0000,9.8
